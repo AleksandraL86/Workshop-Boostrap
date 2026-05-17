@@ -1,0 +1,9 @@
+/* это комментарий */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.bg-lightblue {
+  background-color: #add8e6;
+}
